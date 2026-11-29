@@ -21,16 +21,16 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL("https://aisc.care"),
   title: {
-    default: "AUSO (formerly AISC) | All We Ask For Is To Be Heard",
-    template: "%s | AUSO (formerly AISC)",
+    default: "Autoimmune Support Club (AUSO) (formerly AISC) | All We Ask For Is To Be Heard",
+    template: "%s | Autoimmune Support Club (AUSO) (formerly AISC)",
   },
   description:
-    "AUSO (formerly AISC — Autoimmune Support Club) is a global, community-driven emotional support group for people living with autoimmune diseases and chronic illnesses. Join a quiet place where you are seen, heard, and held.",
+    "Autoimmune Support Club (AUSO) (formerly AISC) is a global, community-driven emotional support group for people living with autoimmune diseases and chronic illnesses. Join a quiet place where you are seen, heard, and held.",
   keywords: [
-    "AUSO",
-    "AUSO (formerly AISC)",
-    "AISC",
+    "Autoimmune Support Club (AUSO) (formerly AISC)",
     "Autoimmune Support Club",
+    "AUSO",
+    "AISC",
     "autoimmune disease support",
     "chronic illness community",
     "autoimmune support group",
@@ -41,22 +41,22 @@ export const metadata: Metadata = {
     "tourette syndrome",
     "turner syndrome",
   ],
-  authors: [{ name: "AUSO (formerly AISC)" }],
-  creator: "AUSO (formerly AISC)",
+  authors: [{ name: "Autoimmune Support Club (AUSO) (formerly AISC)" }],
+  creator: "Autoimmune Support Club (AUSO) (formerly AISC)",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://aisc.care",
-    title: "AUSO (formerly AISC)",
+    title: "Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
-      "AUSO (formerly AISC) — Community-driven emotional support for people living with autoimmune diseases.",
-    siteName: "AUSO (formerly AISC)",
+      "Autoimmune Support Club (AUSO) (formerly AISC) — Community-driven emotional support for people living with autoimmune diseases.",
+    siteName: "Autoimmune Support Club (AUSO) (formerly AISC)",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AUSO (formerly AISC)",
+    title: "Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
-      "AUSO (formerly AISC) — A gentle community for those navigating the landscape of autoimmune disease.",
+      "Autoimmune Support Club (AUSO) (formerly AISC) — A gentle community for those navigating the landscape of autoimmune disease.",
   },
   robots: {
     index: true,

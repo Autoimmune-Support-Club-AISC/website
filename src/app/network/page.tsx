@@ -5,10 +5,11 @@ import { networkCategories } from "@/data/network";
 export const metadata: Metadata = {
   title: "Our Network",
   description:
-    "Explore the student communities, youth organizations, research groups, hospitals, and health nonprofits partnering with AUSO (formerly AISC).",
+    "Explore the student communities, youth organizations, research groups, hospitals, and health nonprofits partnering with Autoimmune Support Club (AUSO) (formerly AISC).",
   keywords: [
+    "Autoimmune Support Club (AUSO) (formerly AISC)",
+    "Autoimmune Support Club",
     "AUSO",
-    "AUSO (formerly AISC)",
     "Autoimmune Support Club partners",
     "AISC network",
     "student wellbeing collaboration",
@@ -20,17 +21,17 @@ export const metadata: Metadata = {
     canonical: "/network",
   },
   openGraph: {
-    title: "Our Network | AUSO (formerly AISC)",
+    title: "Our Network | Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
-      "Student communities, research initiatives, nonprofits, and health organizations collaborating with AUSO (formerly AISC).",
+      "Student communities, research initiatives, nonprofits, and health organizations collaborating with Autoimmune Support Club (AUSO) (formerly AISC).",
     url: "https://aisc.care/network",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Our Network | AUSO (formerly AISC)",
+    title: "Our Network | Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
-      "Explore the organizations and communities partnering with AUSO (formerly AISC).",
+      "Explore the organizations and communities partnering with Autoimmune Support Club (AUSO) (formerly AISC).",
   },
 };
 
@@ -48,9 +49,9 @@ export default function NetworkPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Our Network | AUSO (formerly AISC)",
+    name: "Our Network | Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
-      "Partner organizations and communities collaborating with AUSO (formerly AISC).",
+      "Partner organizations and communities collaborating with Autoimmune Support Club (AUSO) (formerly AISC).",
     url: "https://aisc.care/network",
     mainEntity: {
       "@type": "ItemList",

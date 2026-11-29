@@ -35,8 +35,9 @@ export async function generateMetadata({
       },
     ],
     keywords: [
+      "Autoimmune Support Club (AUSO) (formerly AISC)",
+      "Autoimmune Support Club",
       "AUSO",
-      "AUSO (formerly AISC)",
       "autoimmune disease",
       "friendly fire",
       "self-tolerance",
@@ -52,7 +53,7 @@ export async function generateMetadata({
       canonical: `/articles/${article.slug}`,
     },
     openGraph: {
-      title: `${article.title} | AUSO (formerly AISC)`,
+      title: `${article.title} | Autoimmune Support Club (AUSO) (formerly AISC)`,
       description: article.summary,
       url: `https://aisc.care/articles/${article.slug}`,
       type: "article",
@@ -61,7 +62,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${article.title} | AUSO (formerly AISC)`,
+      title: `${article.title} | Autoimmune Support Club (AUSO) (formerly AISC)`,
       description: article.summary,
     },
   };
@@ -94,7 +95,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     },
     publisher: {
       "@type": "Organization",
-      name: "AUSO (formerly AISC)",
+      name: "Autoimmune Support Club (AUSO) (formerly AISC)",
       alternateName: ["AUSO", "AISC", "Autoimmune Support Club"],
       url: "https://aisc.care",
     },
