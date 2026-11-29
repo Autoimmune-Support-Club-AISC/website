@@ -172,7 +172,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="glow-button-warm cursor-pointer inline-block bg-taupe/90 hover:bg-taupe text-foreground px-8 py-4 rounded-full text-sm font-semibold tracking-widest uppercase font-sans transition-all duration-300 shadow-md hover:scale-105 active:scale-95"
             >
-              Volunteer App
+              Volunteer Applications
             </a>
           </motion.div>
 
