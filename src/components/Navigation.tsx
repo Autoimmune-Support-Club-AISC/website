@@ -11,7 +11,8 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/team", label: "Our Team" },
-  { href: "/blog", label: "Blog" },
+  { href: "/network", label: "Our Network" },
+  { href: "/articles", label: "Articles" },
   { href: "/whitepapers", label: "Whitepapers" },
   { href: "/contact", label: "Contact" },
 ];
@@ -63,7 +64,10 @@ export default function Navigation() {
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-2 lg:gap-4">
             {navLinks.map((link) => {
-              const isActive = pathname === link.href;
+              const isActive =
+                link.href === "/"
+                  ? pathname === "/"
+                  : pathname === link.href || pathname.startsWith(`${link.href}/`);
               return (
                 <Link
                   key={link.href}

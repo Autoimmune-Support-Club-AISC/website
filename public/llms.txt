@@ -1,4 +1,4 @@
-# Autoimmune Support Club (AISC)
+# AUSO (formerly AISC) — Autoimmune Support Club
 
 > A global, community-driven emotional support group for people living with autoimmune diseases and chronic illnesses. Join a quiet place where you are seen, heard, and held.
 
@@ -6,9 +6,13 @@
 - [Home](/): The main entry point to the Autoimmune Support Club community.
 - [About Us](/about): Learn about our mission, vision, and the foundation of our community.
 - [Our Team](/team): Meet the compassionate individuals behind AISC.
-- [Blog](/blog): Read stories, advice, and updates from our community members and experts.
+- [Our Network](/network): Explore student, youth, research, and health organizations partnering with AISC, including [Stusil](https://www.stusil.online/).
+- [Articles](/articles): Read articles on autoimmune science, invisible symptoms, and lived experiences from our community and volunteers.
 - [Whitepapers](/whitepapers): Deep dives and research regarding autoimmune diseases and our community impact.
 - [Contact](/contact): Reach out to us for support, partnerships, or to join the club.
+
+## Featured Articles
+- [Friendly Fire: Why the Body Attacks Itself](/articles/friendly-fire-why-the-body-attacks-itself): Written by Sruthinaya Baskaran (Volunteer, AUSO / formerly AISC). Explains innate vs. adaptive immunity, central and peripheral self-tolerance, organ-specific vs. systemic autoimmune diseases, genetic and environmental triggers, chronic fatigue, brain fog, diagnosis, biologics, and emerging research.
 
 ## Social & Contact Links
 - Email: AISC.care@gmail.com

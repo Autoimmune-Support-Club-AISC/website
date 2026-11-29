@@ -19,13 +19,18 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://aisc.care"),
   title: {
-    default: "Autoimmune Support Club | All We Ask For Is To Be Heard",
-    template: "%s | Autoimmune Support Club",
+    default: "AUSO (formerly AISC) | All We Ask For Is To Be Heard",
+    template: "%s | AUSO (formerly AISC)",
   },
   description:
-    "A global, community-driven emotional support group for people living with autoimmune diseases and chronic illnesses. Join a quiet place where you are seen, heard, and held.",
+    "AUSO (formerly AISC — Autoimmune Support Club) is a global, community-driven emotional support group for people living with autoimmune diseases and chronic illnesses. Join a quiet place where you are seen, heard, and held.",
   keywords: [
+    "AUSO",
+    "AUSO (formerly AISC)",
+    "AISC",
+    "Autoimmune Support Club",
     "autoimmune disease support",
     "chronic illness community",
     "autoimmune support group",
@@ -36,20 +41,22 @@ export const metadata: Metadata = {
     "tourette syndrome",
     "turner syndrome",
   ],
-  authors: [{ name: "Autoimmune Support Club" }],
-  creator: "Autoimmune Support Club",
+  authors: [{ name: "AUSO (formerly AISC)" }],
+  creator: "AUSO (formerly AISC)",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://aisc.care",
-    title: "Autoimmune Support Club",
-    description: "Community-driven emotional support for people living with autoimmune diseases.",
-    siteName: "Autoimmune Support Club",
+    title: "AUSO (formerly AISC)",
+    description:
+      "AUSO (formerly AISC) — Community-driven emotional support for people living with autoimmune diseases.",
+    siteName: "AUSO (formerly AISC)",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Autoimmune Support Club",
-    description: "A gentle community for those navigating the landscape of autoimmune disease.",
+    title: "AUSO (formerly AISC)",
+    description:
+      "AUSO (formerly AISC) — A gentle community for those navigating the landscape of autoimmune disease.",
   },
   robots: {
     index: true,

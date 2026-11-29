@@ -53,7 +53,8 @@ export default function Footer() {
                 { href: "/", label: "Home" },
                 { href: "/about", label: "About Us" },
                 { href: "/team", label: "Our Team" },
-                { href: "/blog", label: "Blog" },
+                { href: "/network", label: "Our Network" },
+                { href: "/articles", label: "Articles" },
                 { href: "/whitepapers", label: "Whitepapers" },
                 { href: "/contact", label: "Contact" },
               ].map((link) => (
