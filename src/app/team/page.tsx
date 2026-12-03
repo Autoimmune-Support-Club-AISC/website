@@ -89,7 +89,7 @@ export default function TeamPage() {
                   <Image src="/team/prithvi.jpg" alt="Prithvi Raj" fill className="object-cover object-top" />
                 </div>
                 <h3 className="font-serif text-lg mb-1 text-foreground">Prithvi Raj</h3>
-                <p className="text-blush/80 text-xs font-medium text-center">Design Volunteer</p>
+                <p className="text-blush/80 text-xs font-medium text-center">Design Lead</p>
               </div>
               {/* Sruthinaya Baskaran*/}
               <div className="flex flex-col items-center">
@@ -106,7 +106,24 @@ export default function TeamPage() {
     Sruthinaya Baskaran
   </a>
 </h3>
-                <p className="text-blush/80 text-xs font-medium text-center">Article and Content Writing Volunteer</p>
+                <p className="text-blush/80 text-xs font-medium text-center">Article and Content Lead</p>
+              </div>
+              {/* Shaarav*/}
+              <div className="flex flex-col items-center">
+                <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden bg-foreground-light/10 mb-4 flex items-center justify-center">
+                  <Image src="/team/Shaarav.webp" alt="Shaarav" fill className="object-cover object-top" />
+                </div>
+                <h3 className="font-serif text-lg mb-1 text-foreground">
+  <a
+    href="https://www.linkedin.com/in/sruthinaya-baskaran-418143323"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="hover:text-blush transition-colors"
+  >
+    Sharaav
+  </a>
+</h3>
+                <p className="text-blush/80 text-xs font-medium text-center">Human Resources (HR)</p>
               </div>
               
               {/* Other Volunteers */}
