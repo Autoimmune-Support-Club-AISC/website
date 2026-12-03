@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Link from "next/link";
 import OrganicShape from "./OrganicShapes";
 
 const faqs = [
@@ -134,6 +135,15 @@ export default function FAQ() {
               </motion.div>
             );
           })}
+        </div>
+
+        <div className="mt-8 text-center">
+          <Link
+            href="/FAQ"
+            className="text-xs text-foreground-light/50 hover:text-blush underline underline-offset-4 transition-colors duration-300"
+          >
+            Read full FAQ
+          </Link>
         </div>
       </div>
     </section>

@@ -1,21 +1,25 @@
 # Autoimmune Support Club (AUSO) (formerly AISC)
 
-> A global, community-driven emotional support group for people living with autoimmune diseases and chronic illnesses. Join a quiet place where you are seen, heard, and held.
+> A global, community-driven emotional support group for people living with autoimmune diseases and chronic illnesses. AISC is now AUSO, where AU stands for Autoimmune and SO stands for Support. Join a quiet place where you are seen, heard, and held.
 
 ## Key Pages
-- [Home](/): The main entry point to the Autoimmune Support Club community.
+- [Home](/): The main entry point to Autoimmune Support Club (AUSO) (formerly AISC).
 - [About Us](/about): Learn about our mission, vision, and the foundation of our community.
-- [Our Team](/team): Meet the compassionate individuals behind AISC.
-- [Our Network](/network): Explore student, youth, research, and health organizations partnering with AISC, including [Stusil](https://www.stusil.online/).
+- [Our Team](/team): Meet the founders and volunteers behind AUSO.
+- [Our Network](/network): Explore student, youth, research, and health organizations partnering with AUSO, including [Stusil](https://www.stusil.online/).
 - [Articles](/articles): Read articles on autoimmune science, invisible symptoms, and lived experiences from our community and volunteers.
 - [Whitepapers](/whitepapers): Deep dives and research regarding autoimmune diseases and our community impact.
+- [What Does Autoimmune Mean?](/autoimmune): A simple, plain-language guide to what autoimmune means, common conditions, and everyday symptoms.
+- [FAQ](/FAQ): Detailed answers about AUSO (formerly AISC), free peer support, and the 2027 AUSO Voice Campaign (an archive of patient stories scheduled for 2027).
 - [Contact](/contact): Reach out to us for support, partnerships, or to join the club.
+- [Privacy Policy](/privacy-policy): How AUSO collects, protects, and respects personal information.
+- [Terms & Conditions](/terms-and-conditions): Terms governing use of the website and community spaces.
 
 ## Featured Articles
 - [Friendly Fire: Why the Body Attacks Itself](/articles/friendly-fire-why-the-body-attacks-itself): Written by Sruthinaya Baskaran (Volunteer, AUSO / formerly AISC). Explains innate vs. adaptive immunity, central and peripheral self-tolerance, organ-specific vs. systemic autoimmune diseases, genetic and environmental triggers, chronic fatigue, brain fog, diagnosis, biologics, and emerging research.
 
 ## Social & Contact Links
-- Email: AISC.care@gmail.com
+- Email: AISC.care@gmail.com / autoimmunesupportclub@gmail.com
 - Instagram: https://www.instagram.com/autoimmune_support_club
 - Threads: https://www.threads.com/@autoimmune_support_club
 - LinkedIn: https://www.linkedin.com/company/aisc_care/

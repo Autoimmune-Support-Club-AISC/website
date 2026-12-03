@@ -35,6 +35,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: '/',
       },
     ],
-    sitemap: 'https://aisc.care/sitemap.xml',
+    sitemap: '/sitemap.xml',
   };
 }

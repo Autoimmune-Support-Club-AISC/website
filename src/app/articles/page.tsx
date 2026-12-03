@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "Articles | Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
       "Thoughtful articles on autoimmune science and lived experiences written by our community and volunteers at Autoimmune Support Club (AUSO) (formerly AISC).",
-    url: "https://aisc.care/articles",
+    url: "/articles",
     type: "website",
   },
   twitter: {
@@ -41,13 +41,13 @@ export default function ArticlesPage() {
     name: "Articles | Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
       "Articles on autoimmune science, invisible symptoms, and community care.",
-    url: "https://aisc.care/articles",
+    url: "/articles",
     mainEntity: {
       "@type": "ItemList",
       itemListElement: articles.map((article, idx) => ({
         "@type": "ListItem",
         position: idx + 1,
-        url: `https://aisc.care/articles/${article.slug}`,
+        url: `/articles/${article.slug}`,
         name: article.title,
       })),
     },

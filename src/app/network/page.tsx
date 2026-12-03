@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     title: "Our Network | Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
       "Student communities, research initiatives, nonprofits, and health organizations collaborating with Autoimmune Support Club (AUSO) (formerly AISC).",
-    url: "https://aisc.care/network",
+    url: "/network",
     type: "website",
   },
   twitter: {
@@ -52,7 +52,7 @@ export default function NetworkPage() {
     name: "Our Network | Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
       "Partner organizations and communities collaborating with Autoimmune Support Club (AUSO) (formerly AISC).",
-    url: "https://aisc.care/network",
+    url: "/network",
     mainEntity: {
       "@type": "ItemList",
       itemListElement: organizations.map((org, idx) => ({

@@ -19,7 +19,6 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aisc.care"),
   title: {
     default: "Autoimmune Support Club (AUSO) (formerly AISC) | All We Ask For Is To Be Heard",
     template: "%s | Autoimmune Support Club (AUSO) (formerly AISC)",
@@ -46,10 +45,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://aisc.care",
     title: "Autoimmune Support Club (AUSO) (formerly AISC)",
     description:
-      "Autoimmune Support Club (AUSO) (formerly AISC) — Community-driven emotional support for people living with autoimmune diseases.",
+      "Autoimmune Support Club (AUSO) (formerly AISC) is a community-driven emotional support group for people living with autoimmune diseases.",
     siteName: "Autoimmune Support Club (AUSO) (formerly AISC)",
   },
   twitter: {

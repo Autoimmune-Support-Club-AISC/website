@@ -55,7 +55,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${article.title} | Autoimmune Support Club (AUSO) (formerly AISC)`,
       description: article.summary,
-      url: `https://aisc.care/articles/${article.slug}`,
+      url: `/articles/${article.slug}`,
       type: "article",
       authors: [article.author.name],
       section: article.category,
@@ -82,10 +82,10 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     headline: article.title,
     description: article.summary,
     articleSection: article.category,
-    url: `https://aisc.care/articles/${article.slug}`,
+    url: `/articles/${article.slug}`,
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://aisc.care/articles/${article.slug}`,
+      "@id": `/articles/${article.slug}`,
     },
     author: {
       "@type": "Person",
@@ -97,7 +97,6 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       "@type": "Organization",
       name: "Autoimmune Support Club (AUSO) (formerly AISC)",
       alternateName: ["AUSO", "AISC", "Autoimmune Support Club"],
-      url: "https://aisc.care",
     },
   };
 

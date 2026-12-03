@@ -87,6 +87,12 @@ export default function Footer() {
                 AISC.care@gmail.com
               </a>
               <a
+                href="mailto:autoimmunesupportclub@gmail.com"
+                className="text-foreground-light/60 hover:text-blush text-sm transition-colors duration-300 cursor-hover"
+              >
+                autoimmunesupportclub@gmail.com
+              </a>
+              <a
                 href="https://www.instagram.com/autoimmune_support_club"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -134,8 +140,22 @@ export default function Footer() {
         <div className="mt-16 pt-8 border-t border-taupe/15">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-foreground-light/40 text-xs tracking-wider">
-              &copy; {new Date().getFullYear()} Autoimmune Support Club. All rights reserved.
+              &copy; {new Date().getFullYear()} Autoimmune Support Club (AUSO). All rights reserved.
             </p>
+            <div className="flex items-center gap-5 text-xs text-foreground-light/45">
+              <Link
+                href="/privacy-policy"
+                className="hover:text-blush transition-colors duration-300"
+              >
+                Privacy Policy
+              </Link>
+              <Link
+                href="/terms-and-conditions"
+                className="hover:text-blush transition-colors duration-300"
+              >
+                Terms &amp; Conditions
+              </Link>
+            </div>
             <p className="text-foreground-light/30 text-xs italic font-serif">
               &ldquo;All we ask for is to be heard&rdquo;
             </p>

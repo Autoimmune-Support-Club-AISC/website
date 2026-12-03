@@ -380,7 +380,7 @@ export default function ContactPage() {
                 LinkedIn
               </h3>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/company/aisc_care/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cursor-hover text-foreground-light/60 hover:text-blush text-sm transition-colors duration-300"
