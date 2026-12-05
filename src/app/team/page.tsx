@@ -39,7 +39,7 @@ const coreVolunteers = [
     {
     name: "Prana P.P",
     role: "Article and Content Volunteer",
-    image: "/team/Prana.webp",
+    image: "/team/prana.webp",
     linkedin: "https://www.linkedin.com/",
   },
 ];
