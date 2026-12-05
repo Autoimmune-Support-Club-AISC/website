@@ -36,6 +36,12 @@ const coreVolunteers = [
     image: "/team/Shaarav.webp",
     linkedin: "https://www.linkedin.com/in/shaarav-shaarav-86a065376/",
   },
+    {
+    name: "Prana P.P",
+    role: "Article and Content Volunteer",
+    image: "/team/Prana.webp",
+    linkedin: "https://www.linkedin.com/",
+  },
 ];
 
 function LinkedInIcon() {
