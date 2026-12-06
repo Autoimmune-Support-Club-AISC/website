@@ -1,6 +1,8 @@
 import { Metadata } from "next";
 import ArticlesClient from "./ArticlesClient";
-import { articles } from "@/data/articles";
+import { getAllArticles } from "@/data/articles";
+
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "Articles",
@@ -34,7 +36,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ArticlesPage() {
+export default async function ArticlesPage() {
+  const articles = await getAllArticles();
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -59,7 +62,7 @@ export default function ArticlesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <ArticlesClient />
+      <ArticlesClient initialArticles={articles} />
     </>
   );
 }

@@ -6,9 +6,10 @@ import Link from "next/link";
 import PageTransition from "@/components/PageTransition";
 import OrganicShape, { OrganicDivider } from "@/components/OrganicShapes";
 import MaskedTextReveal from "@/components/MaskedTextReveal";
-import { articles } from "@/data/articles";
+import { articles as staticArticles, type Article } from "@/data/articles";
 
-export default function ArticlesClient() {
+export default function ArticlesClient({ initialArticles }: { initialArticles?: Article[] }) {
+  const articles = initialArticles && initialArticles.length > 0 ? initialArticles : staticArticles;
   return (
     <PageTransition>
       {/* Hero */}

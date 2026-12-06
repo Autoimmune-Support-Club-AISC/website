@@ -30,6 +30,25 @@ export interface Article {
   sections: ArticleSection[];
 }
 
+const OPS_ARTICLES_URL =
+  process.env.NEXT_PUBLIC_OPS_ARTICLES_URL ||
+  "https://auso-mail-worker.auso-mail.workers.dev/api/ops/public/articles";
+
+export async function getAllArticles(): Promise<Article[]> {
+  try {
+    const res = await fetch(OPS_ARTICLES_URL, { next: { revalidate: 60 } });
+    if (res.ok) {
+      const data = (await res.json()) as { articles?: Article[] };
+      const remote = data.articles || [];
+      const seen = new Set(remote.map((a) => a.slug));
+      return [...remote, ...articles.filter((a) => !seen.has(a.slug))];
+    }
+  } catch {
+    // Fallback to static articles if Worker is unreachable during offline build
+  }
+  return articles;
+}
+
 export const articles: Article[] = [
   {
     slug: "friendly-fire-why-the-body-attacks-itself",
